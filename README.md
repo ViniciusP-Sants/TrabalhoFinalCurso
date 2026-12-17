@@ -14,7 +14,6 @@ Este projeto apresenta um *benchmark* comparativo, transparente e estatisticamen
 
 O fluxo de engenharia adotado opera em duas camadas complementares:
 1. **Otimização e Benchmark Estatístico (Python 3.12):** acoplamento das metaheurísticas a um modelo analítico-empírico de linha de transmissão (substrato FR4: $\varepsilon_r = 4{,}4$, $h = 1{,}6\text{ mm}$, $\tan\delta = 0{,}02$) para otimizar o comprimento ($L$), a largura ($W$) e o recuo da alimentação ($X_f$) em **30 execuções independentes pareadas por população inicial**, seguidas de análise de sensibilidade paramétrica e testes estatísticos não paramétricos.
-2. **Validação em Onda Completa e Ajuste Fino 3D (MATLAB Antenna Toolbox):** simulação tridimensional pelo **Método dos Momentos (MoM)** (`patchMicrostripInsetfed`) da solução vencedora do PSO, quantificando os efeitos parasitas do plano de terra finito ($50{,}0 \times 55{,}0\text{ mm}$) e das fendas de alimentação, seguida de sintonia fina coordenada de $L$ e $X_f$.
 
 ---
 

@@ -1,4 +1,4 @@
-# Otimização Metaheurística de Antena de Microfita (*Patch*) em 2,4 GHz (GA, PSO e GWO) com Validação Eletromagnética 3D (MoM)
+# Otimização Metaheurística de Antena de Microfita (*Patch*) em 2,4 GHz (GA, PSO e GWO)
 
 Repositório oficial dos códigos-fonte, experimentos estatísticos e scripts de validação eletromagnética desenvolvidos no Trabalho de Conclusão de Curso (TCC) em **Engenharia de Computação** pela **Universidade Federal de Itajubá (UNIFEI – Campus Itabira)**.
 

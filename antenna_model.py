@@ -5,7 +5,6 @@ C0 = 299792458.0        # Velocidade da luz no vácuo (m/s)
 F_TARGET = 2.4          # Frequência alvo (GHz)
 ER = 4.4                # Permissividade relativa do FR4
 H_SUB = 1.6             # Espessura do substrato (mm)
-TAN_D = 0.02            # Tangente de perdas típica do FR4
 Z0 = 50.0               # Impedância característica da porta (Ohms)
 
 # Limites do Espaço de Busca: [L (mm), W (mm), Xf (mm)] - Tabela III

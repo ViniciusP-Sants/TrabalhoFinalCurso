@@ -156,7 +156,7 @@ def main():
     print(f"{'Comparação Pareada':<22} | {'Estatística W':<15} | {'p-valor':<18} | {'Conclusão (Bonferroni = 0.0167)'}")
     print("-" * 95)
     for label, a, b in comparacoes:
-        stat, p_val = wilcoxon(a, b, alternative="less")
+        stat, p_val = wilcoxon(a, b, alternative="two-sided")
         concl = "Significativo (p < 0.0167)" if p_val < alpha_bonf else "Não significativo"
         print(f"{label:<22} | {stat:<15.1f} | {p_val:<18.4e} | {concl}")
 
@@ -223,7 +223,7 @@ def main():
     # FIGURA 4: Boxplot de Estabilidade (30 Execuções)
     plt.figure(figsize=(7.5, 5))
     data_box = [fit_pso, fit_ga, fit_gwo]
-    bp = plt.boxplot(data_box, tick_labels=["PSO (DEAP)", "GA (DEAP)", "GWO (Proposto)"], patch_artist=True, showmeans=True)
+    bp = plt.boxplot(data_box, tick_labels=["PSO (DEAP)", "GA (DEAP)", "GWO (DEAP + Numpy)"], patch_artist=True, showmeans=True)
     box_colors = ["#a6c8e0", "#ffcb99", "#f4a6a6"]
     for patch, color in zip(bp["boxes"], box_colors):
         patch.set_facecolor(color)

@@ -41,9 +41,9 @@ Configuração padrão: população $N = 30$, $T_{\max} = 100$ iterações, mesm
 | Modelo / Algoritmo | L (mm) | W (mm) | X<sub>f</sub> (mm) | f<sub>r</sub> (GHz) | S<sub>11</sub> (dB) | VSWR | Ganho (dBi) | BW (MHz) | Fitness Médio |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Baseline** (Não Otimizado) | 32,00 | 38,00 | 10,00 | 2,2238 | -2,69 | 6,50 | -0,27 | 91,0 | 4,92708 |
-| **GWO** (Canônico) | 29,53 | 38,26 | 10,12 | 2,4001 | -21,49 | 1,18 | 3,46 | 164,3 | 0,27605 |
-| **GA** (Canônico) | 29,53 | 38,36 | 10,10 | 2,4000 | -21,72 | 1,18 | 3,47 | 165,9 | 0,26351 |
-| **PSO (Canônico)** | **29,54** | **38,25** | **10,10** | **2,4000** | **-21,98** | **1,17** | **3,50** | **170,0** | **0,25619** |
+| **GWO** | 29,53 | 38,26 | 10,12 | 2,4001 | -21,49 | 1,18 | 3,46 | 164,3 | 0,27605 |
+| **GA**  | 29,53 | 38,36 | 10,10 | 2,4000 | -21,72 | 1,18 | 3,47 | 165,9 | 0,26351 |
+| **PSO **| **29,54** | **38,25** | **10,10** | **2,4000** | **-21,98** | **1,17** | **3,50** | **170,0** | **0,25619** |
 
 - **Validação Estatística Não Paramétrica:** Testes globais de **Friedman** ($Q = 49{,}4000$, $p = 1{,}87 \times 10^{-11}$) e **Kruskal-Wallis** ($H = 65{,}2610$, $p = 6{,}74 \times 10^{-15}$), seguidos por comparações *post-hoc* bilaterais de **Wilcoxon** com correção de Bonferroni ($\alpha_{\text{Bonf}} = 0{,}0167$), confirmando a hierarquia estatisticamente significativa: **$\text{PSO} \succ \text{GA} \succ \text{GWO}$**.
 - **Sensibilidade Paramétrica:** Avaliada para $T_{\max} \in \{100, 150, 200\}$, mutação do GA ($p_m \in \{0{,}05; 0{,}20; 0{,}40\}$), inércia do PSO ($w \in \{0{,}40; 0{,}70; 0{,}90\}$) e alcateia do GWO ($N \in \{15, 30, 50\}$).
@@ -89,8 +89,8 @@ pip install deap numpy scipy matplotlib
 ### 1. Benchmark de Otimização e Análise Estatística (Python)
 
 ```bash
-git clone [https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git](https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git)
-cd SEU-REPOSITORIO/python
+git clone [https://github.com/ViniciusP-Sants/TrabalhoFinalCurso.git](https://github.com/ViniciusP-Sants/TrabalhoFinalCurso.git)
+cd TrabalhoFinalCurso/python
 python run_experiments.py
 ```
 Os experimentos utilizam sementes fixas e populações iniciais pareadas, assegurando a reprodutibilidade exata das métricas e dos testes estatísticos reportados na monografia.
